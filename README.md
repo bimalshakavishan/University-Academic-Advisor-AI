@@ -68,4 +68,4 @@ python -m streamlit run streamlit_app.py
 This project is provided for educational or personal use unless otherwise specified.
 
 ## streamlit app
-- Streamlit app: [University Academic Advisor AI · Streamlit](https://university-academic-advisor-aigit-8a7dfpefzom5xeojf4fqng.streamlit.app/)
+- Streamlit app:[University Academic Advisor AI · Streamlit](https://university-academic-advisor-aigit-8a7dfpefzom5xeojf4fqng.streamlit.app/)
