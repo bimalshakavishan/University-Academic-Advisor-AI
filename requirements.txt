@@ -1,0 +1,13 @@
+streamlit
+langchain
+langgraph
+chromadb
+sentence-transformers
+pypdf
+faiss-cpu
+python-dotenv
+groq
+openai
+langchain-groq
+langchain-huggingface
+langchain-chroma

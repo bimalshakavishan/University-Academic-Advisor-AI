@@ -1,0 +1,19 @@
+# Python / local environment
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Project runtime artifacts
+chroma_db/
+*.sqlite3
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
