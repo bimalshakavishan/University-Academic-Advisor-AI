@@ -2,7 +2,7 @@
 
 A Streamlit-based academic advisor assistant for answering university questions using a simple retrieval and planning workflow.
 
-## Overview
+## Overview 
 
 This project provides a chat interface that helps students ask questions about academic policies, coursework, advising, and handbook-related guidance. The app uses:
 
