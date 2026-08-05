@@ -53,9 +53,9 @@ GROQ_API_KEY=your_groq_api_key_here
 
 5. Start the app:
 
-```powershell
+````powershell
 python -m streamlit run streamlit_app.py
-```
+````
 
 ## Notes
 
